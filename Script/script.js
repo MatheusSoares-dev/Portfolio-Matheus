@@ -4,11 +4,11 @@ ScrollTrigger.config({ ignoreMobileResize: true });
 
 const tlPreloader = gsap.timeline()
 
-gsap.set(".conteudo h1", {
+gsap.set(".conteudo .loader-title", {
     autoAlpha: 1
 })
 
-const letraPreloader = SplitText.create(".conteudo h1", {
+const letraPreloader = SplitText.create(".conteudo .loader-title", {
     type: "chars",
     charsClass: "letraPreloader"
 }

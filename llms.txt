@@ -1,0 +1,21 @@
+# Matheus Soares
+
+> Portfólio profissional de Matheus Soares, desenvolvedor front-end, com projetos de desenvolvimento web, web design, interfaces interativas e animações para web.
+
+## Sobre
+
+Matheus Soares cria e desenvolve sites e interfaces digitais, combinando design, código e movimento. O portfólio demonstra trabalho com HTML, CSS, JavaScript, React, Next.js e GSAP.
+
+## Projetos em destaque
+
+- [É de Casa](https://edecasa-servicos.vercel.app/): site de serviço de marido de aluguel.
+- [Jacob Companhia](https://jacobcompanhia.vercel.app/): projeto de site desenvolvido por Matheus Soares.
+- [BF Tattoo](https://bf-tattoo.vercel.app/): projeto de site desenvolvido por Matheus Soares.
+- [Outros trabalhos](https://matheusdev-one.vercel.app/outros-trabalhos/index2.html): página de trabalhos e experimentos adicionais.
+
+## Links oficiais
+
+- [Portfólio](https://matheusdev-one.vercel.app/)
+- [GitHub](https://github.com/MatheusSoares-dev)
+- [LinkedIn](https://www.linkedin.com/in/matheus-soares-073615279/)
+- [Instagram](https://www.instagram.com/matheus.so)
